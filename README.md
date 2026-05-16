@@ -20,6 +20,14 @@ The purpose of this project is to explore how repetitive manual tasks can be aut
 
 ---
 
+## How to Run
+for i in range(A):
+    pyautogui.typewrite("B")
+input A- Message repeating time
+input B- Message
+
+---
+
 ## How It Works
 The script takes two inputs from the user:
 1. The message/text to be repeated  
